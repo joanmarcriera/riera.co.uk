@@ -1,6 +1,6 @@
 /*
  * riera.co.uk, Portfolio System chrome
- * Ships on every site in the family. Each page declares data-site on <html>
+ * Used by the hub pages (index.html, credentials/). Each page declares data-site on <html>
  * to mark itself as the current entry in the switcher + family footer.
  */
 

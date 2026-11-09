@@ -1,7 +1,7 @@
 # riera.co.uk
 
 Single-page professional portfolio for [riera.co.uk](https://riera.co.uk/), the hub
-of a small family of sites. Served by GitHub Pages from the `main` branch root.
+of the family: this hub plus `cv.riera.co.uk` and `blog.riera.co.uk`. Served by GitHub Pages from the `main` branch root.
 
 ## Quick start
 
@@ -12,39 +12,30 @@ No build step required. To test locally:
 python3 -m http.server 8000
 
 # Then visit http://localhost:8000
-# Press ⌘K (or Ctrl+K) to test the site switcher
 ```
 
 Push changes to `main` branch; the site deploys automatically within minutes.
 
 ## Structure
 
-- `index.html`: the portfolio (hero, portfolio index, approach, experience,
-  credentials, platform, products, contact).
-- `styles.css`: the visual system (Inter, Space Grotesk, JetBrains Mono; light
-  sections with dark `scope-dark` bands; the ⌘K switcher).
-- `app.js`: builds the portfolio directory, the family footer, and the ⌘K site
-  switcher from the shared `SITES` array. Ships on every site in the family.
+- `index.html`: the homepage (hero, work, advisory, record, credentials, built,
+  contact).
+- `home.css`: the homepage stylesheet.
+- `styles.css`: the older visual system, still used by `credentials/` (light sections
+  with dark `scope-dark` bands).
+- `app.js`: builds the Index switcher (⌘K / Ctrl+K) on both pages and the family footer
+  on `credentials/`, from the three-entry `SITES` array.
+- `credentials/index.html`: the credentials page (titles, issuers and years only).
 - `CNAME`: custom domain binding.
 - `assets/documents/`: public publications and articles only.
 
 ## Site family
 
-The ⌘K switcher (press ⌘K on any page) and the footer are driven by the `SITES`
-array in `app.js`:
+The family is the hub plus two sites. The former microsites redirect to the hub.
 
-- `riera.co.uk`: portfolio and entry point
+- `riera.co.uk`: this hub and entry point
 - `cv.riera.co.uk`: curriculum vitae
-- `cxo.riera.co.uk`: CTO playbook
-- `sme.riera.co.uk`: SME automation practice (fixed-scope audit and reference stack)
-- `cnc.riera.co.uk`: CNCraft
-- `i2e.riera.co.uk`: Image to Excalidraw
-- `llm.riera.co.uk`: personal LLM notes
-- `mac.riera.co.uk`: Mac rebuild notes
-- `grid.joanmarcriera.es`: EU grid capacity map
-- `recover.joanmarcriera.es`: wallet recovery helper
 - `blog.riera.co.uk`: Lab notes
-- `ev.riera.co.uk`: EV cost tool
 
 ## Deployment
 

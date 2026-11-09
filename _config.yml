@@ -1,0 +1,10 @@
+# GitHub Pages (Jekyll) build settings for riera.co.uk.
+# Without this file Jekyll publishes every file in the repo: CLAUDE.md, the HANDOFF note and
+# tools/ were reachable on the live site (checked 9 Nov 2026). Internal folders stay out.
+exclude:
+  - drafts
+  - preview
+  - tools
+  - CLAUDE.md
+  - README.md
+  - HANDOFF-2026-09-05.md

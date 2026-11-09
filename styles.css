@@ -13,7 +13,7 @@
   --paper-2: oklch(97% 0.003 250);
   --ink:     oklch(18% 0.01 260);
   --ink-2:   oklch(38% 0.008 260);
-  --ink-3:   oklch(58% 0.006 260);
+  --ink-3:   oklch(54% 0.006 260); /* 4.9:1 on --paper (was 58%, 4.2:1, Lighthouse 9 Nov) */
   --line:    oklch(90% 0.006 250);
   --line-2:  oklch(82% 0.008 250);
 
@@ -570,7 +570,7 @@ button { font: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .tl-date { font-family: var(--font-mono); font-size: 0.82rem; color: var(--ink-2); }
-.tl-body h4 {
+.tl-body h3 {
   font-size: 1rem;
   font-weight: 500;
   letter-spacing: -0.005em;
